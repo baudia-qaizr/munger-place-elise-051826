@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elise, five days to a comms team that leads the work · QAIZR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --noir: #0a0a0a;
+    --ivory: #f5f4f0;
+    --white: #ffffff;
+    --stone: #8a8680;
+    --mid: #6b6b6b;
+    --border: #d8d4cc;
+    --signal-cyan: #37D1FF;
+    --signal-blue: #1990FF;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+    font-weight: 400;
+    color: var(--noir);
+    background: var(--white);
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: -0.003em;
+  }
+  a { color: inherit; text-decoration: none; }
+  p { margin: 0 0 18px 0; }
+  strong { font-weight: 600; }
+
+  /* TYPE SCALE */
+  .t-display { font-weight: 800; font-size: clamp(56px, 7vw, 104px); line-height: 0.94; letter-spacing: -0.038em; color: var(--noir); }
+  .t-h1 { font-weight: 800; font-size: clamp(48px, 5.4vw, 72px); line-height: 0.96; letter-spacing: -0.036em; color: var(--noir); }
+  .t-h2 { font-weight: 700; font-size: clamp(32px, 3.4vw, 48px); line-height: 1.0; letter-spacing: -0.032em; color: var(--noir); }
+  .t-h3 { font-weight: 700; font-size: 26px; line-height: 1.15; letter-spacing: -0.020em; color: var(--noir); }
+  .t-h4 { font-weight: 600; font-size: 19px; line-height: 1.25; letter-spacing: -0.015em; color: var(--noir); }
+  .t-lede { font-weight: 400; font-size: 19px; line-height: 1.55; letter-spacing: -0.005em; color: var(--noir); }
+  .t-body { font-weight: 400; font-size: 15px; line-height: 1.65; letter-spacing: -0.003em; color: var(--noir); }
+  .t-small { font-weight: 400; font-size: 13px; line-height: 1.55; letter-spacing: -0.002em; color: var(--noir); }
+  .t-label { font-weight: 500; font-size: 10px; line-height: 1.0; letter-spacing: 0.22em; text-transform: uppercase; color: var(--noir); }
+  .t-stone { color: var(--stone); }
+  .t-mid { color: var(--mid); }
+
+  .r-display { width: 56px; height: 2px; background: var(--noir); margin: 0 0 28px 0; }
+  .r-full { width: 100%; height: 1px; background: var(--noir); }
+  .r-soft { width: 100%; height: 1px; background: var(--border); }
+
+  /* SECTION LABEL */
+  .sec-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--noir);
+    padding: 8px 14px;
+    border: 1px solid var(--noir);
+    margin-bottom: 32px;
+    background: transparent;
+  }
+  .band-noir .sec-tag {
+    color: var(--ivory);
+    border-color: var(--ivory);
+  }
+
+  /* SECTIONS */
+  section { width: 100vw; padding: 120px 6vw; }
+  .band-white { background: var(--white); color: var(--noir); }
+  .band-ivory { background: var(--ivory); color: var(--noir); }
+  .band-noir { background: var(--noir); color: var(--white); }
+
+  .s-inner { max-width: 1280px; margin: 0 auto; }
+  .s-inner--wide { max-width: 1440px; margin: 0 auto; }
+  .s-inner--narrow { max-width: 960px; margin: 0 auto; }
+  .s-header { margin-bottom: 64px; }
+  .s-header.centered { text-align: center; }
+  .s-header.centered .r-display { margin-left: auto; margin-right: auto; }
+  .s-header .t-lede { max-width: 760px; margin-top: 28px; color: var(--mid); }
+  .s-header.centered .t-lede { margin-left: auto; margin-right: auto; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    background: var(--noir);
+    color: var(--ivory);
+    overflow: hidden;
+    padding: 0;
+  }
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 6vw 120px 6vw;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-right { position: relative; overflow: hidden; background: var(--noir); }
+  .hero-right::before {
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 480px; height: 480px;
+    background: radial-gradient(circle, rgba(55, 209, 255, 0.18) 0%, rgba(25, 144, 255, 0.08) 40%, transparent 70%);
+    border-radius: 50%;
+    z-index: 1;
+  }
+  .hero-right::after {
+    content: "QAIZR";
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 800;
+    font-size: clamp(48px, 6vw, 84px);
+    letter-spacing: 0.14em;
+    color: rgba(245, 244, 240, 0.10);
+    z-index: 2;
+  }
+
+  .hero .h-label {
+    font-weight: 500; font-size: 10px;
+    letter-spacing: 0.24em; text-transform: uppercase;
+    color: rgba(245,244,240,0.62);
+    margin-bottom: 48px;
+  }
+  .hero .h-rule {
+    width: 56px; height: 2px;
+    background: var(--ivory);
+    margin-bottom: 40px;
+  }
+  .hero h1 {
+    font-weight: 800;
+    font-size: clamp(52px, 5.8vw, 92px);
+    line-height: 0.94;
+    letter-spacing: -0.038em;
+    color: var(--ivory);
+    margin-bottom: 40px;
+    max-width: 780px;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: rgba(255,255,255,0.5);
+    font-weight: 800;
+  }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 18px 34px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+    white-space: nowrap;
+  }
+  .btn--white { background: var(--white); color: var(--noir); border-color: var(--white); }
+  .btn--white:hover { background: var(--ivory); border-color: var(--ivory); }
+  .btn--ghost { background: transparent; color: rgba(245,244,240,0.75); border-color: rgba(245,244,240,0.22); }
+  .btn--ghost:hover { border-color: rgba(245,244,240,0.7); color: var(--ivory); }
+  .btn--noir { background: var(--noir); color: var(--white); border-color: var(--noir); }
+  .btn--noir:hover { background: #1a1a1a; border-color: #1a1a1a; }
+  .btn--outline { background: transparent; color: var(--noir); border-color: var(--border); }
+  .btn--outline:hover { border-color: var(--noir); }
+
+  .hero-meta {
+    margin-top: 64px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(245,244,240,0.18);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 640px;
+  }
+  .hero-meta .hm { display: flex; flex-direction: column; gap: 6px; }
+  .hero-meta .hm .k {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: rgba(245,244,240,0.55);
+  }
+  .hero-meta .hm .v {
+    font-size: 15px; font-weight: 500;
+    color: var(--ivory);
+    letter-spacing: -0.003em;
+  }
+
+  /* CHARACTER CARD */
+  .char-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+    margin-top: 48px;
+  }
+  .char-cell {
+    padding: 36px 28px 36px 0;
+  }
+  .char-cell + .char-cell {
+    border-left: 1px solid var(--border);
+    padding-left: 28px;
+  }
+  .char-cell .ck {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 14px;
+  }
+  .char-cell .cv {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--noir);
+    line-height: 1.35;
+    letter-spacing: -0.012em;
+  }
+
+  /* PROBLEM BLOCKS */
+  .problem-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 56px;
+    padding: 56px 0;
+    border-top: 1px solid var(--border);
+    align-items: start;
+  }
+  .problem-row:first-of-type { border-top: 1px solid var(--noir); }
+  .problem-row:last-of-type { border-bottom: 1px solid var(--noir); }
+  .problem-row .pr-tag {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+  }
+  .problem-row .pr-tag .pr-sub {
+    display: block;
+    margin-top: 10px;
+    font-weight: 400;
+    color: var(--stone);
+    letter-spacing: 0.22em;
+    font-size: 10px;
+  }
+  .problem-row .pr-body h3 {
+    font-weight: 700;
+    font-size: clamp(28px, 2.8vw, 40px);
+    line-height: 1.05;
+    letter-spacing: -0.028em;
+    color: var(--noir);
+    margin-bottom: 20px;
+  }
+  .problem-row .pr-body blockquote {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.4;
+    letter-spacing: -0.012em;
+    color: var(--noir);
+    padding-left: 20px;
+    border-left: 2px solid var(--noir);
+    margin: 20px 0 24px 0;
+  }
+  .problem-row .pr-body p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--mid);
+    max-width: 680px;
+  }
+
+  /* GUIDE */
+  .guide-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 48px;
+    border-top: 1px solid var(--noir);
+  }
+  .guide-col { padding: 56px 40px 16px 0; }
+  .guide-col + .guide-col {
+    border-left: 1px solid var(--border);
+    padding-left: 40px;
+  }
+  .guide-col .gc-tag {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+    margin-bottom: 24px;
+  }
+  .guide-col .gc-tag .gc-sub {
+    display: block;
+    margin-top: 8px;
+    font-weight: 400;
+    color: var(--stone);
+  }
+  .guide-col h3 {
+    font-weight: 700;
+    font-size: clamp(28px, 2.6vw, 36px);
+    line-height: 1.05;
+    letter-spacing: -0.028em;
+    color: var(--noir);
+    margin-bottom: 20px;
+  }
+  .guide-col p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--mid);
+  }
+
+  /* PROOF ROW */
+  .proof-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+    margin-top: 48px;
+  }
+  .proof-cell { padding: 48px 40px 48px 0; }
+  .proof-cell + .proof-cell {
+    border-left: 1px solid var(--border);
+    padding-left: 40px;
+  }
+  .proof-cell .pv {
+    font-weight: 800;
+    font-size: clamp(44px, 4.8vw, 64px);
+    line-height: 0.96;
+    letter-spacing: -0.036em;
+    color: var(--noir);
+    margin-bottom: 14px;
+  }
+  .proof-cell .pk {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+    margin-bottom: 18px;
+  }
+  .proof-cell .pp {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--mid);
+    max-width: 360px;
+  }
+
+  /* TESTIMONIALS */
+  .quote-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 48px;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+  }
+  .quote-cell { padding: 44px 32px 44px 0; }
+  .quote-cell + .quote-cell {
+    border-left: 1px solid var(--border);
+    padding-left: 32px;
+  }
+  .quote-cell blockquote {
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 1.45;
+    letter-spacing: -0.010em;
+    color: var(--noir);
+    margin: 0 0 20px 0;
+  }
+  .quote-cell .qa {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--noir);
+    letter-spacing: -0.003em;
+    margin-bottom: 4px;
+  }
+  .quote-cell .qm {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  /* VALUES (kept for reference, not currently used) */
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 48px;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+  }
+  .values-cell { padding: 44px 32px 44px 0; }
+  .values-cell + .values-cell {
+    border-left: 1px solid var(--border);
+    padding-left: 32px;
+  }
+  .values-cell .vl {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--noir);
+    margin-bottom: 14px;
+  }
+  .values-cell .vh {
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: var(--noir);
+    margin-bottom: 14px;
+  }
+  .values-cell p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--mid);
+    margin: 0;
+  }
+
+  /* PLAN */
+  .plan-callout {
+    margin-top: 36px;
+    margin-bottom: 48px;
+    padding: 36px 40px;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    align-items: baseline;
+  }
+  .plan-callout .pcl {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+  }
+  .plan-callout .pcl .pcl-sub {
+    display: block;
+    margin-top: 8px;
+    font-weight: 400;
+    color: var(--stone);
+  }
+  .plan-callout .pcb {
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--noir);
+    max-width: 780px;
+    letter-spacing: -0.005em;
+  }
+
+  .weeks { margin-top: 24px; border-top: 1px solid var(--noir); }
+  .week-row {
+    display: grid;
+    grid-template-columns: 120px 1fr 1.5fr;
+    gap: 48px;
+    padding: 44px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
+  }
+  .week-row:last-child { border-bottom: 1px solid var(--noir); }
+  .week-row .wk-num {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.22em;
+    color: var(--noir);
+    font-variant-numeric: tabular-nums;
+  }
+  .week-row .wk-title {
+    font-weight: 700;
+    font-size: clamp(26px, 2.6vw, 36px);
+    line-height: 1.0;
+    letter-spacing: -0.028em;
+    color: var(--noir);
+    padding-top: 4px;
+  }
+  .week-row .wk-body {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--mid);
+    max-width: 560px;
+  }
+
+  /* OFFER */
+  .cta-split {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 80px;
+    margin-top: 48px;
+    padding: 72px 6vw;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+    align-items: start;
+  }
+  .cta-col .cta-tag {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+    margin-bottom: 24px;
+  }
+  .cta-col .cta-tag .cta-sub {
+    display: block;
+    margin-top: 8px;
+    font-weight: 400;
+    color: var(--stone);
+  }
+  .cta-col h3 {
+    font-weight: 800;
+    font-size: clamp(44px, 5vw, 68px);
+    line-height: 0.98;
+    letter-spacing: -0.036em;
+    color: var(--noir);
+    margin-bottom: 20px;
+  }
+  .cta-col .cta-price {
+    font-weight: 800;
+    font-size: clamp(64px, 7vw, 96px);
+    line-height: 1.0;
+    letter-spacing: -0.040em;
+    margin-bottom: 20px;
+    font-variant-numeric: tabular-nums;
+    color: var(--noir);
+  }
+  .cta-col .cta-price .d { color: var(--noir); font-weight: 600; margin-right: 6px; }
+  .cta-col .cta-price-sub {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 28px;
+    margin-top: -8px;
+  }
+  .cta-col p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--mid);
+    max-width: 440px;
+    margin-bottom: 24px;
+  }
+  .cta-col ul { list-style: none; padding: 0; margin: 0 0 24px 0; }
+  .cta-col ul li {
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--noir);
+    letter-spacing: -0.003em;
+  }
+  .cta-col ul li:first-child { border-top: 1px solid var(--noir); }
+  .cta-col ul li:last-child { border-bottom: 1px solid var(--noir); }
+
+  /* STAKES */
+  .failure-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    margin-top: 48px;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+  }
+  .failure-cell {
+    padding: 44px 40px 44px 0;
+  }
+  .failure-cell:nth-child(even) {
+    border-left: 1px solid var(--border);
+    padding-left: 40px;
+    padding-right: 0;
+  }
+  .failure-cell:nth-child(n+3) {
+    border-top: 1px solid var(--border);
+  }
+  .failure-cell .fk {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+    margin-bottom: 18px;
+  }
+  .failure-cell h4 {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.018em;
+    color: var(--noir);
+    margin-bottom: 14px;
+  }
+  .failure-cell p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--mid);
+  }
+
+  /* OUTCOME */
+  .success-grid { margin-top: 48px; border-top: 1px solid var(--noir); }
+  .success-row {
+    display: grid;
+    grid-template-columns: 180px 1fr 1.4fr;
+    gap: 40px;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: baseline;
+  }
+  .success-row:last-child { border-bottom: 1px solid var(--noir); }
+  .success-row .sk {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+  }
+  .success-row .sw {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    color: var(--noir);
+  }
+  .success-row .sb {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--mid);
+  }
+
+  /* CLOSE / FINAL CTA */
+  .close-final {
+    margin-top: 48px;
+    padding: 72px 40px;
+    border-top: 1px solid var(--noir);
+    border-bottom: 1px solid var(--noir);
+    text-align: left;
+  }
+  .close-final .cf-tag {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--noir);
+    margin-bottom: 24px;
+  }
+  .close-final h3 {
+    font-weight: 800;
+    font-size: clamp(40px, 4.6vw, 64px);
+    line-height: 1.0;
+    letter-spacing: -0.034em;
+    color: var(--noir);
+    margin-bottom: 28px;
+    max-width: 900px;
+  }
+  .close-final p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--mid);
+    max-width: 780px;
+    margin-bottom: 28px;
+  }
+  .close-final .cf-sign {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--noir);
+    letter-spacing: -0.003em;
+    margin-top: 12px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 40px 6vw 44px 6vw;
+    background: var(--noir);
+    color: var(--white);
+    border-top: 2px solid var(--signal-cyan);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+  }
+  footer .f-mark { display: inline-block; line-height: 0; }
+  footer .f-mark svg { display: block; width: 220px; height: auto; }
+  footer .f-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.62);
+    max-width: 920px;
+  }
+  footer .f-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  footer .f-links a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 2px solid var(--signal-cyan);
+    padding-bottom: 3px;
+  }
+  footer .f-links a:hover { color: var(--signal-cyan); }
+  footer .f-links .sep {
+    color: rgba(255,255,255,0.32);
+    border: none;
+    padding: 0;
+  }
+
+  /* MEDIA */
+  @media (max-width: 1024px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-right { display: none; }
+    .hero-content { padding: 80px 6vw 96px 6vw; }
+    .hero-meta { grid-template-columns: 1fr 1fr; }
+    .char-grid { grid-template-columns: 1fr 1fr; }
+    .char-cell + .char-cell { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 28px; }
+    .char-cell { padding: 28px 0; }
+    .char-cell:nth-child(3), .char-cell:nth-child(4) { border-top: 1px solid var(--border); }
+    .problem-row { grid-template-columns: 1fr; gap: 16px; padding: 40px 0; }
+    .guide-split { grid-template-columns: 1fr; }
+    .guide-col + .guide-col { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 40px; margin-top: 16px; }
+    .proof-grid { grid-template-columns: 1fr; }
+    .proof-cell + .proof-cell { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 36px; }
+    .proof-cell { padding: 36px 0; }
+    .quote-grid { grid-template-columns: 1fr; }
+    .quote-cell + .quote-cell { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 36px; }
+    .quote-cell { padding: 36px 0; }
+    .values-grid { grid-template-columns: 1fr; }
+    .values-cell + .values-cell { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 36px; }
+    .values-cell { padding: 36px 0; }
+    .plan-callout { grid-template-columns: 1fr; gap: 16px; }
+    .week-row { grid-template-columns: 1fr; gap: 12px; }
+    .cta-split { grid-template-columns: 1fr; gap: 40px; padding: 56px 6vw; }
+    .failure-grid { grid-template-columns: 1fr; }
+    .failure-cell { padding: 36px 0; }
+    .failure-cell:nth-child(even),
+    .failure-cell:nth-child(n+3) { border-left: none; padding-left: 0; padding-right: 0; }
+    .failure-cell:nth-child(n+2) { border-top: 1px solid var(--border); padding-top: 36px; }
+    .success-row { grid-template-columns: 1fr; gap: 10px; }
+  }
+  @media (max-width: 640px) {
+    section { padding: 80px 6vw; }
+    .hero-meta { grid-template-columns: 1fr; }
+    .char-grid { grid-template-columns: 1fr; }
+    .hero-actions .btn { flex: 1 1 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="h-label">For Elise &middot; Munger Place Church &middot; Prepared by Brian Audia, QAIZR &middot; May 6, 2026</div>
+    <div class="h-rule"></div>
+    <h1>Elise, five days to a comms team that <em>leads the work, not chases it.</em></h1>
+    <div class="hero-actions">
+      <a href="#offer" class="btn btn--white">Lock The Sprint &middot; $1,000</a>
+      <a href="#plan" class="btn btn--ghost">See The Plan</a>
+    </div>
+    <div style="margin-top: 24px; display: inline-block; padding: 10px 16px; border: 1px solid rgba(245,244,240,0.32); font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(245,244,240,0.85);">Day-4 Guarantee &middot; Working Agents At Level 4 Or Every Dollar Back</div>
+    <div class="hero-meta">
+      <div class="hm"><span class="k">Who</span><span class="v">Elise + The Munger Place Comms Team</span></div>
+      <div class="hm"><span class="k">Duration</span><span class="v">5 Days &middot; 5 Sessions &middot; Week of May 18</span></div>
+      <div class="hm"><span class="k">Investment</span><span class="v">$1,000 Founding &middot; $1,500 After May 18</span></div>
+    </div>
+  </div>
+  <div class="hero-right"></div>
+</section>
+
+<!-- WHO THIS IS FOR -->
+<section id="character" class="band-ivory">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">Who This Is For</div>
+      <h2 class="t-display">Elise Pope and the Munger Place comms desk this page is built for.</h2>
+      <p class="t-lede">Before we get to anything you are supposed to do next, we want to put Munger Place on the page. Everything that follows is written for <em>you specifically</em>: the church you are stewarding, the five ministry leads on your roster, the eighteen-month moment your congregation is in, and the words from our May 3 call.</p>
+    </div>
+    <div class="char-grid">
+      <div class="char-cell">
+        <div class="ck">The Church</div>
+        <div class="cv">Munger Place Church. A 100-year-old building, a current congregation about 18 months in. Five ministry areas, an every-age and every-socioeconomic-level audience in the room. Generous donor base. An agency partner relationship for content and writing on the side.</div>
+      </div>
+      <div class="char-cell">
+        <div class="ck">The People</div>
+        <div class="cv">You as Director of Communications, the sole person in the department. Five ministry leads as your primary internal customers. The senior pastor and the church council setting the vision. The agency partners assisting on the writing. One desk, five clients, one Sunday morning.</div>
+      </div>
+      <div class="char-cell">
+        <div class="ck">The Current State</div>
+        <div class="cv">A relaunch rhythm still finding itself. Sunday mornings look different than they did a year ago. Giving is steady, expenses are up, attendance is down. The tier-1, 2, 3 system is on paper. The enforcement layer between paper and practice is missing. No AI tools yet inside the comms motion.</div>
+      </div>
+      <div class="char-cell">
+        <div class="ck">What You Want</div>
+        <div class="cv">In your words on our call: streamline the expectations from the ministry leads, and streamline the output so the story is told before the moment, not after it. Donors honored, ministries aligned, the one-person desk amplified instead of overrun.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROBLEM -->
+<section id="problem" class="band-white">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">The Problem</div>
+      <h2 class="t-display">Three problems you described on our call, in the order you named them.</h2>
+      <p class="t-lede">You described the situation at Munger Place on three levels: the visible version, the version that costs you week to week, and the deeper question about what this season actually becomes. All three live below, attributed, close to your words.</p>
+    </div>
+
+    <div class="problem-row">
+      <div class="pr-tag">
+        What You Are Dealing With
+        <span class="pr-sub">The Visible Problem</span>
+      </div>
+      <div class="pr-body">
+        <h3>The work is happening before communications hears about it.</h3>
+        <blockquote>&ldquo;We are finding out about things after they happen. So the good work is being done, but I in communications don&rsquo;t hear about it until the day after the ministry has launched.&rdquo;</blockquote>
+        <p>Communications at Munger Place is supposed to be the front of the story, not the cleanup crew behind it. When ministry teams launch before the brief reaches you, you are rebuilding the announcement after the moment instead of shaping the invitation before it. The tier system on paper says one thing. The reality on Sunday says another. The donor who funded the trip reads the recap, not the invitation.</p>
+      </div>
+    </div>
+
+    <div class="problem-row">
+      <div class="pr-tag">
+        What It Is Costing You
+        <span class="pr-sub">How It Feels Week To Week</span>
+      </div>
+      <div class="pr-body">
+        <h3>Too much, said too many ways, heard by too few.</h3>
+        <blockquote>&ldquo;As we are communicating with the church, whether it is in an announcement on a Sunday morning or in a newsletter, we are simply saying too much to then nothing&rsquo;s being heard.&rdquo;</blockquote>
+        <p>Every tier-3 event that gets pushed at tier-1 volume crowds out the events that were planned correctly. The newsletter gets longer. The Sunday announcement runs longer. The audience listens shorter. By the time the message lands, the people who needed to hear it are looking at the wrong tier of noise. The cleanup work compounds, and it lands on one desk.</p>
+      </div>
+    </div>
+
+    <div class="problem-row">
+      <div class="pr-tag">
+        What Is At Stake
+        <span class="pr-sub">The Deeper Question</span>
+      </div>
+      <div class="pr-body">
+        <h3>Giving is steady. Expenses are up. People are down.</h3>
+        <blockquote>&ldquo;Giving is steady. But expenses are up and people are down.&rdquo;</blockquote>
+        <p>Eighteen months into the current congregation, the fundamentals are being tested. A church that cannot tell its own story before the moment, that cannot honor the donor before the gift gets allocated, that cannot align five ministry leads to one Sunday-morning announcement, is the church that drifts further from clarity each quarter. The Sprint is the cheapest hedge against that drift, and the lowest-disruption way to install the enforcement layer Munger Place already needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT THE PROGRAM -->
+<section id="about" class="band-ivory">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">About The Program</div>
+      <h2 class="t-display">QAIZR&rsquo;s Five-Day Agent Sprint, sized for one ministry desk.</h2>
+      <p class="t-lede">Two things, in this order: what Munger Place is plugging into, and who is in the room with the comms team every day. The methodology first, the deliverer second, so each can be judged on its own merit.</p>
+    </div>
+
+    <div class="guide-split">
+      <div class="guide-col">
+        <div class="gc-tag">
+          What You Are Plugging Into
+          <span class="gc-sub">QAIZR&rsquo;s methodology, refined inside the Humans+Agents community.</span>
+        </div>
+        <h3>A People-Powered, AI-Accelerated installation methodology that fits inside one hour a day.</h3>
+        <p>The arc your team will run is QAIZR&rsquo;s Five-Day Agent Sprint, refined inside the <a href="https://humansplusagents.ai/signal/view/platform-overview/customer-hplusa-onboarding" style="color: var(--noir); border-bottom: 1px solid var(--border);">Humans+Agents community</a> of transformation experts and proven across industries from finance to HR to client services. Munger Place is joining a methodology already tested on real organizations, walking out with working agents on real ministry work. The methodology is yours to keep and re-run on the next ministry function: kids, outreach, finance, whatever desk needs the same amplification next.</p>
+      </div>
+      <div class="guide-col">
+        <div class="gc-tag">
+          Who Is In The Room With You
+          <span class="gc-sub">Brian Audia, founder and CEO of QAIZR.</span>
+        </div>
+        <h3>Brian Audia spent two decades building People + Process systems for organizations under pressure to do more with less. He installs the AI-Accelerated layer on top so a one-person desk ships like a ten-person team.</h3>
+        <p>As founder and CEO of QAIZR, Brian&rsquo;s work is grounded in one conviction: business is a tool for human flourishing. The People-Powered, AI-Accelerated stack he installs at Munger Place starts with your actual seat (your tier system, your five ministry leads, your donor-honoring story), turns it into a Chief of Staff file the agents read every morning, then builds the agents that take the cleanup work off your desk so you can spend Sunday morning telling the story instead of chasing it. Brian leads each daily session live, leaves coaching notes between sessions, and has the full Humans+Agents community of transformation experts on the bench behind him.</p>
+      </div>
+    </div>
+
+    <div class="proof-grid">
+      <div class="proof-cell">
+        <div class="pv">5</div>
+        <div class="pk">Days To A Working Agent</div>
+        <p class="pp">QAIZR&rsquo;s Sprint format installs a working agent in five one-hour sessions, not five months. The agent is live by Day 4, scored on camera against an advisor-derived rubric.</p>
+      </div>
+      <div class="proof-cell">
+        <div class="pv">90<span style="font-size: 0.42em; font-weight: 700; letter-spacing: 0.05em; margin-left: 6px;">MIN</span></div>
+        <div class="pk">Total Daily Investment</div>
+        <p class="pp">Sixty minutes live with the cohort, plus about thirty minutes of applied work on a real Munger Place ministry brief or donor recap. Built into Elise&rsquo;s schedule, not stacked on top of it.</p>
+      </div>
+      <div class="proof-cell">
+        <div class="pv"><span style="font-size: 0.65em; vertical-align: top; margin-right: 4px;">$</span>1K</div>
+        <div class="pk">Founding Cohort Price</div>
+        <p class="pp">Five thousand dollars of comparable work, packaged for one thousand for the founding ministry cohort that locks Mon May 18. The price moves to fifteen hundred after that.</p>
+      </div>
+    </div>
+
+    <div class="quote-grid">
+      <div class="quote-cell">
+        <blockquote>&ldquo;First AI training I&rsquo;ve taken where I walk out with a working system in hand.&rdquo;</blockquote>
+        <div class="qa">Tommy Rhoads</div>
+        <div class="qm">Sprint Cohort &middot; April 2026</div>
+      </div>
+      <div class="quote-cell">
+        <blockquote>&ldquo;I don&rsquo;t even know what a Python script is, and I now have an AI system that updates my entire business operating system every night at 2 AM while I sleep.&rdquo;</blockquote>
+        <div class="qa">Katie Milton Jordan</div>
+        <div class="qm">CEO, SimpleEDO.ai &middot; Sprint Cohort</div>
+      </div>
+      <div class="quote-cell">
+        <blockquote>&ldquo;With most courses I end up being better informed. Six days into this one I&rsquo;m a badass looking for better problems to solve with the skills I&rsquo;ve learned.&rdquo;</blockquote>
+        <div class="qa">Richard Nicholas</div>
+        <div class="qm">Sprint Cohort &middot; April 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PLAN -->
+<section id="plan" class="band-white">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">The Plan</div>
+      <h2 class="t-display">Two things, on purpose. The promise underneath, and the five days that deliver it.</h2>
+      <p class="t-lede">Here is what Munger Place is guaranteed, and here is the sequence of days that delivers it. Both on the page, so saying yes is the easy part, and so the team can think it over with the actual shape of the week in front of them.</p>
+    </div>
+
+    <div class="plan-callout">
+      <div class="pcl">
+        The Promise
+        <span class="pcl-sub">What You Are Guaranteed</span>
+      </div>
+      <div class="pcb">
+        Elise, your Munger Place comms desk shows up for one sixty-minute session a day for five days, the week of May 18. Between sessions you apply the work to a real ministry request and a real donor story, and Brian reviews progress in the cohort channel. By the end of Day 4 the desk has working agents at Level 4, scored on camera against an advisor-derived rubric. Day 5 is the cohort bake-off and the path-forward plan. That is what the one thousand dollars buys, in writing, on this page.
+      </div>
+    </div>
+
+    <div class="plan-callout">
+      <div class="pcl">
+        The Guarantee
+        <span class="pcl-sub">Day-4 Or Every Dollar Back</span>
+      </div>
+      <div class="pcb">
+        If the Munger Place comms desk does not have working agents at Level 4 by the end of Day 4, scored on camera, every dollar comes back. No clauses, no carve-outs. The risk lives on QAIZR&rsquo;s side of the agreement, not the church&rsquo;s.
+      </div>
+    </div>
+
+    <div class="weeks">
+      <div class="week-row">
+        <div class="wk-num">DAY 01 &middot; MON MAY 18</div>
+        <div class="wk-title">The Executive AI Operating System.</div>
+        <div class="wk-body">Install the mental model before anyone builds anything. The Eight Levels of AI Execution, from Manual through Documented, Workflow, Agent, Orchestration, Swarm, Self-Governing, Portfolio. We place where the Munger Place comms motion sits today (mostly Level 0 to 1 inside the desk; some Level 2 in the agency-partner workflow), where Level 4 is, and the orders of magnitude in between. Then we open the workspace together and stand up your Munger Place Operate folder, the value chain across the comms motion, and the GAAPC structure inside each function: Goals, Advisors, Agents, Projects, Contacts.</div>
+      </div>
+      <div class="week-row">
+        <div class="wk-num">DAY 02 &middot; TUE MAY 19</div>
+        <div class="wk-title">Your Chief of Staff File.</div>
+        <div class="wk-body">Yesterday we built the body. Today we give it a brain. The Chief of Staff file is the standing context every Munger Place agent reads before doing any work. We build yours together in the hour, tuned to the church: ICP (the every-age, every-socioeconomic-level audience), the tier-1, 2, 3 system encoded as rules, the five ministry leads named with their roles and channels, the agency-partner handoff conventions, the senior pastor&rsquo;s vision language, and the donor-honoring voice the church uses about generosity. The file grows with you. Start with three sections; add rules as you find patterns.</div>
+      </div>
+      <div class="week-row">
+        <div class="wk-num">DAY 03 &middot; WED MAY 20</div>
+        <div class="wk-title">Build Your First Agent &middot; The Agent Builder.</div>
+        <div class="wk-body">You have the system. You have the brain. Now you give it hands. Not a prompt, an agent. The Five-File Agent Structure, always the same: Start Here, Golden Example, Process, Context, Quality. Then the meta-move: the Agent Builder, the agent that builds all your other agents. Point it at any repeating deliverable in the Munger Place comms motion (intake briefs, tier classification, donor recap drafts) and it stands up the next agent for you. <strong>By the end of this session the desk has at least one working agent, and the natural first one is the Ministry Brief Agent: it intakes from each ministry lead, classifies tier at the source, demands the pre-event story before anything ships, and outputs a clean brief Elise reviews instead of authors.</strong></div>
+      </div>
+      <div class="week-row">
+        <div class="wk-num">DAY 04 &middot; THU MAY 21</div>
+        <div class="wk-title">Make It Better, Measurably &middot; Day-5 Confirmation.</div>
+        <div class="wk-body">The first pass is never the best pass. Good once is luck, good on purpose is a method. We run the 3-3-3 method live on the desk&rsquo;s agents. Pick an advisor (Annie F. Downs for storytelling, Andy Stanley for ministry communication, Seth Godin for invitation-culture clarity), the advisor is the rubric, four to six criteria scored one to ten, three rounds of three improvements, never edit the source file. The desk scores its agents against the rubric in the room. <strong>This is also where the Day-5 outcome is confirmed: working agents at Level 4, scored, on camera.</strong> Then we frame what comes next.</div>
+      </div>
+      <div class="week-row">
+        <div class="wk-num">DAY 05 &middot; FRI MAY 22</div>
+        <div class="wk-title">The Bake-Off &amp; The Path From Here.</div>
+        <div class="wk-body">The session that pulls forward what comes next. We run a friendly cohort bake-off: every agent built during the week shows in the room, scored once more, the strongest one wins. Then we walk Levels 5 to 8 (Orchestration, Swarm, Self-Governing, Portfolio) using examples from prior cohorts. Munger Place leaves with a clear picture of the path from here: the natural Level-5 candidate is the Donor Story Agent feeding the Ministry Brief Agent, so the comms motion runs through one connected system instead of three disconnected ones. Same desk, same tier system, every ministry function able to run the same Sprint next.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE OFFER -->
+<section id="offer" class="band-ivory">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">The Offer</div>
+      <h2 class="t-display">Everything Munger Place gets for the next five days, on one page.</h2>
+      <p class="t-lede">The investment on the left. The daily rhythm on the right. Nothing hidden, nothing deferred, nothing that arrives later.</p>
+    </div>
+
+    <div class="cta-split">
+      <div class="cta-col">
+        <div class="cta-tag">
+          The Agreement
+          <span class="cta-sub">One flat investment.</span>
+        </div>
+        <div class="cta-price"><span class="d">$</span>1,000</div>
+        <div class="cta-price-sub">Founding Ministry Cohort &middot; Locks Mon May 18 &middot; $1,500 After</div>
+        <h3 style="font-size: clamp(28px, 2.6vw, 36px); margin-bottom: 18px;">One flat investment covering five days, five sessions, and the Munger Place comms cohort.</h3>
+        <p>A single invoice for the full engagement. The comms desk in the room for every session, with Brian leading each session live. No per-seat billing, no platform fees stacked on top, no surprise line items at the end.</p>
+        <ul>
+          <li>Five live sessions with Brian, sixty minutes each.</li>
+          <li>The Munger Place Operate folder &amp; GAAPC structure, stood up live in Day 01.</li>
+          <li>The Munger Place Chief of Staff file, built live with the desk in Day 02.</li>
+          <li>A working agent at Level 4 by Day 03: Ministry Brief Agent as the natural first build.</li>
+          <li>The Agent Builder in your hands, so the next agent is a Day-6 job, not a quarterly initiative.</li>
+          <li>Day-4 confirmation: agents scored on camera against an advisor-derived rubric.</li>
+          <li>The path-forward plan and the cohort bake-off, locked in Day 05.</li>
+          <li>Daily coaching from Brian between sessions, in the cohort channel.</li>
+          <li>Access to the Humans+Agents community context library for the duration of the cohort.</li>
+          <li>Day-4 Guarantee: working agents at Level 4 or every dollar back.</li>
+        </ul>
+      </div>
+      <div class="cta-col">
+        <div class="cta-tag">
+          The Daily Rhythm
+          <span class="cta-sub">What each day looks like.</span>
+        </div>
+        <h3>One session a day, applied work between, a daily coaching loop.</h3>
+        <p>Each day follows the same cadence so the desk is never guessing when the next thing is happening. Show up, ship the work, get coached, repeat for five days.</p>
+        <ul>
+          <li>One sixty-minute live session each day, same time, Mon through Fri.</li>
+          <li>Between sessions: apply the work to a real Munger Place ministry request.</li>
+          <li>30 to 60 minutes of homework against a real intake or a real donor recap.</li>
+          <li>Brian reviews progress and leaves coaching notes daily in the channel.</li>
+          <li>Daily window for blockers, prompts, and live debugging.</li>
+          <li>Day 4: every agent scored on camera. Day 5: bake-off and path-forward plan.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IS AT STAKE -->
+<section id="stakes" class="band-white">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">What Is At Stake</div>
+      <h2 class="t-display">What happens if this conversation ends here and the desk keeps doing cleanup work.</h2>
+      <p class="t-lede">No manufactured risk. These four costs are already showing up inside Munger Place week over week. They are on the page because they are the reason we are having this conversation in the first place.</p>
+    </div>
+    <div class="failure-grid">
+      <div class="failure-cell">
+        <div class="fk">Risk &middot; 1</div>
+        <h4>The 18-month window does not stay open.</h4>
+        <p>A current congregation 18 months in is still building its rhythm. The decisions made this quarter shape the next two years. A communications desk that cannot lead the story today is a desk that is still rebuilding it next May. The ministry leads, the donors, and the people deciding whether to come back this Sunday all read the same signal: is this church still finding its feet, or is it shipping?</p>
+      </div>
+      <div class="failure-cell">
+        <div class="fk">Risk &middot; 2</div>
+        <h4>The one-person department stays the bottleneck.</h4>
+        <p>Communications at Munger Place is one person serving five ministry leads, the senior pastor, the church council, a donor base, and a Sunday-morning audience. Every additional event that arrives without a brief, every tier-3 ask that wants tier-1 promotion, every story that surfaces after the launch lands on the same desk. Without the Sprint, every new ministry initiative makes the bottleneck worse, not better.</p>
+      </div>
+      <div class="failure-cell">
+        <div class="fk">Risk &middot; 3</div>
+        <h4>Generosity stops compounding when it is not honored.</h4>
+        <p>A donor who gives because they believe in the mission needs to see the mission honored in the story. A scholarship for a youth mission trip needs the post-trip story, told well, so the next scholarship is given with the same generosity. When the desk is doing cleanup work after the fact, the compounding loop breaks. The donor still gives the next time. They might not give the time after that. The pipeline of generosity Munger Place runs on quietly thins.</p>
+      </div>
+      <div class="failure-cell">
+        <div class="fk">Risk &middot; 4</div>
+        <h4>The system on paper stops mattering.</h4>
+        <p>Munger Place already has the tier system, the request-window math, the staff meeting cadence, the agency partners. None of it is the problem. The problem is the human enforcement layer between the system and the work. Without an agent in the loop, the system on paper stays on paper, the agency partners ship to the wrong tier, the staff meeting stays a 15-minute prayer check-in instead of a business cadence, and the disconnect compounds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE OUTCOME -->
+<section id="outcome" class="band-ivory">
+  <div class="s-inner">
+    <div class="s-header">
+      <div class="sec-tag">The Outcome</div>
+      <h2 class="t-display">Tuesday of the following week the comms motion at Munger Place is different. Here is what different looks like.</h2>
+      <p class="t-lede">One resolved problem per row, mapped to what you named on our call. The future below is a specific one, built around the Munger Place desk, the tier system, and the donor-honoring story Elise wants told before the event, not after it.</p>
+    </div>
+    <div class="success-grid">
+      <div class="success-row">
+        <div class="sk">Resolved &middot; 1</div>
+        <div class="sw">The desk walks out with working agents at Level 4, plus the Agent Builder.</div>
+        <div class="sb">A Ministry Brief Agent as the natural first build, owned by Elise, running on real Munger Place intake and scored on camera against an advisor-derived rubric. Then the Agent Builder, the agent that builds the rest, in your hands, so the next agent (Donor Story Agent) is a Day-6 build, not a quarterly initiative.</div>
+      </div>
+      <div class="success-row">
+        <div class="sk">Resolved &middot; 2</div>
+        <div class="sw">The Munger Place Chief of Staff file is live and every agent reads it first.</div>
+        <div class="sb">The tier-1, 2, 3 system, the five ministry-lead roles and channels, the senior pastor&rsquo;s vision language, the donor-honoring voice, the agency-partner handoff conventions: in one place, maintained by the desk. Every future agent reads it before acting. The work the desk does once stops having to be re-explained every time.</div>
+      </div>
+      <div class="success-row">
+        <div class="sk">Resolved &middot; 3</div>
+        <div class="sw">The Ministry Brief Agent runs the intake every Monday morning.</div>
+        <div class="sb">It catches every ministry request at the source, classifies tier (1, 2, 3, or out of bounds), demands the pre-event story before anything ships, and routes the right slice to the right agency partner. Elise reviews briefs instead of authoring them. The cleanup-work tax becomes pre-work; the desk leads the motion instead of chasing it.</div>
+      </div>
+      <div class="success-row">
+        <div class="sk">Resolved &middot; 4</div>
+        <div class="sw">The Donor Story Agent ships the story before Sunday.</div>
+        <div class="sb">It pulls from the Ministry Brief Agent&rsquo;s structured handoff, drafts the donor-honoring story so the next gift is asked with the last gift&rsquo;s outcome attached, and coordinates with the agency partners. The compounding-generosity loop closes. Donors see their giving honored in the story before the next ask, not three weeks after the trip ended.</div>
+      </div>
+      <div class="success-row">
+        <div class="sk">Resolved &middot; 5</div>
+        <div class="sw">Munger Place has a methodology, not a vendor relationship.</div>
+        <div class="sb">After Day 5, the Sprint methodology lives in your Operate folder. The next ministry function (kids, outreach, finance, building) gets its own Sprint, its own Chief of Staff file, its own agents. Munger Place owns the playbook. The Sprint becomes the template the church runs.</div>
+      </div>
+      <div class="success-row">
+        <div class="sk">Resolved &middot; 6</div>
+        <div class="sw">The kids ministry runs the next Sprint.</div>
+        <div class="sb">Or outreach, or finance, or any function that wants the same agent layer the comms desk has. Brian hands you the methodology playbook on Day 5; the next ministry team runs it themselves on the same cadence. Five days, a working agent, the desk stays one person while the throughput multiplies.</div>
+      </div>
+    </div>
+
+    <div class="close-final">
+      <div class="cf-tag">The Close</div>
+      <h3>You said let&rsquo;s streamline. This is what streamlined looks like, in writing.</h3>
+      <p>Elise, you came to the call ready. In fifteen minutes you named the upstream breakdown, the cleanup-work tax, and the cost of inaction. You said the work needs to move from postwork to pre-work, and the donor story needs to be honored before the gift, not after it. The Sprint is the five-day version of that move. One hour a day, working agents by Day 4, the Ministry Brief Agent and the Donor Story Agent in your seat by the end of the week, the methodology yours to run on every ministry function from there.</p>
+      <p>When the comms desk is ready, lock the cohort for the week of May 18 and we will go.</p>
+      <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px;">
+        <a href="https://connect.intuit.com/t/scs-v1-5195675d00d34ecf908bb74fcea8fdf1679c17d03dc44e789d2d758daf0eedf54892ec4337114bb1afca23b594bd9a6b?locale=en_US&amp;utm_source=sharelink" target="_blank" rel="noopener" class="btn btn--noir">Secure Your Spot</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a href="https://qzr.ai" class="f-mark" aria-label="QAIZR AI" target="_blank" rel="noopener">
+    <svg viewBox="130 70 1240 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QAIZR AI">
+      <defs>
+        <radialGradient id="mp-coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 252) rotate(90) scale(112)">
+          <stop offset="0" stop-color="#F4FBFF" stop-opacity="0.9"/>
+          <stop offset="0.56" stop-color="#45D6FF" stop-opacity="0.2"/>
+          <stop offset="1" stop-color="#45D6FF" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="mp-qaizr-grad" x1="120" y1="140" x2="790" y2="320" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#F1F6FC"/>
+          <stop offset="1" stop-color="#DDE9F7"/>
+        </linearGradient>
+        <linearGradient id="mp-ai-grad" x1="1120" y1="158" x2="1420" y2="336" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#70E8FF"/>
+          <stop offset="1" stop-color="#1F90FF"/>
+        </linearGradient>
+      </defs>
+      <text x="812" y="325" text-anchor="end" fill="url(#mp-qaizr-grad)" font-size="214" font-family="Space Grotesk, Inter, Arial, sans-serif" font-weight="600" letter-spacing="7.6">Q<tspan dx="-0.6">A</tspan><tspan dx="-0.2">I</tspan><tspan dx="0.1">Z</tspan><tspan dx="-0.2">R</tspan></text>
+      <circle cx="960" cy="252" r="66" stroke="#2DBCE8" stroke-width="6" stroke-linecap="round" stroke-dasharray="392 23" stroke-dashoffset="-52" opacity="0.86"/>
+      <circle cx="960" cy="252" r="104" fill="url(#mp-coreGlow)"/>
+      <path d="M955.8 84 C956.2 162 957.2 212 958.8 252 C957.2 292 956.2 342 955.8 420 L964.2 420 C963.8 342 962.8 292 961.2 252 C962.8 212 963.8 162 964.2 84 Z" fill="#2DBCE8" opacity="0.95"/>
+      <circle cx="960" cy="252" r="14" fill="#F4FBFF"/>
+      <text x="1108" y="325" text-anchor="start" fill="url(#mp-ai-grad)" font-size="214" font-family="Space Grotesk, Inter, Arial, sans-serif" font-weight="625" letter-spacing="7.2">A<tspan dx="-0.3">I</tspan></text>
+    </svg>
+  </a>
+  <div class="f-label">QAIZR Five-Day Agent Sprint &middot; Custom for Elise Pope, Munger Place Church</div>
+  <div class="f-links">
+    <a href="https://qzr.ai" target="_blank" rel="noopener">qzr.ai</a>
+    <span class="sep">&middot;</span>
+    <a href="mailto:baudia@qzr.ai">baudia@qzr.ai</a>
+  </div>
+</footer>
+
+</body>
+</html>
